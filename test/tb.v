@@ -9,6 +9,7 @@ module tb ();
     #1;
   end
 
+  // Wire up the inputs and outputs:
   reg clk;
   reg rst_n;
   reg ena;
@@ -17,6 +18,10 @@ module tb ();
   wire [7:0] uo_out;
   wire [7:0] uio_out;
   wire [7:0] uio_oe;
+`ifdef GL_TEST
+  wire VPWR = 1'b1;
+  wire VGND = 1'b0;
+`endif
 
   tt_um_alu_secuencial user_project (
     
