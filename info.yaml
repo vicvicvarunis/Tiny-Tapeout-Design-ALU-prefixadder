@@ -18,13 +18,13 @@ project:
   # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
   source_files:
     - "prefix_adder.sv"
-    - "Mux_instancia_ALU (1).sv"
-    - "Buffer_Triestado (1).sv"
-    - "divisor (2).sv"
-    - "Mux_seleccion_ALU (1).sv"
-    - "flags_nzcv (1).sv"
-    - "Top_ALU (1).sv"
-    - "Top_ALU_secuencial (1).sv"
+    - "Mux_instancia_ALU .sv"
+    - "Buffer_Triestado .sv"
+    - "divisor .sv"
+    - "Mux_seleccion_ALU .sv"
+    - "flags_nzcv .sv"
+    - "Top_ALU .sv"
+    - "Top_ALU_secuencial .sv"
     - "project.sv"
 
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
