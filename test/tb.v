@@ -19,6 +19,13 @@ module tb ();
   wire [7:0] uio_oe;
 
   tt_um_alu_secuencial user_project (
+    
+      // Include power ports for the Gate Level test:
+`ifdef GL_TEST
+      .VPWR(VPWR),
+      .VGND(VGND),
+`endif
+    
       .ui_in  (ui_in),
       .uo_out (uo_out),
       .uio_in (uio_in),
